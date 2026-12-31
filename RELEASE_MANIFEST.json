@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "va_lawm_model.pth",
+      "run": "va_lawm",
+      "sha256": "b711e1cafa3d3318b3fd6cbbe6c47d52f412e874d642fe9c18e529885ad75930",
+      "mb": 68.3
+    }
+  ]
+}
