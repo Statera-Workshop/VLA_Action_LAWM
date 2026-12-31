@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| LAWM | `control.action_policy` | supervised (imitation) | from_scratch action expert on a frozen public VLM, S budget | pass | 0.690 | 1 / 1 |
+| LAWM | `control.action_policy` | supervised (imitation) | from_scratch action expert on a frozen public VLM, S budget | pass | 0.690 | 3 / 3 |
 
 ## Method
 
@@ -27,6 +27,10 @@ Value: closed-loop success rate (right block released on the right plate within 
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `va_lawm` | 0.690 | 0.165 | 0.365 | 0.454 -> 0.052 | pass |
+| 778 | `va_lawm_s778` | 0.685 | 0.165 | 0.365 | 0.601 -> 0.053 | pass |
+| 779 | `va_lawm_s779` | 0.725 | 0.165 | 0.365 | 0.460 -> 0.052 | pass |
+
+All 3 finished seeds: mean 0.700, range 0.685 - 0.725 (failed runs included).
 
 ![training loss](curve.png)
 

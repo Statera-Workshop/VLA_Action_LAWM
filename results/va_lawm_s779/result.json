@@ -1,0 +1,32 @@
+{
+  "model": "va_lawm_s779",
+  "group": "VLA",
+  "stage": "S-train",
+  "metric": "success_rate",
+  "value": 0.7249999642372131,
+  "baseline": 0.16500000655651093,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.365
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 23:56:35",
+  "extra": {
+    "trained_params": 17060936,
+    "base": "SmolVLM-256M-Instruct (first 12 language layers, frozen) + flow-matching expert",
+    "light_reimplementation": true,
+    "seed": 779,
+    "bs": 32,
+    "demos": 6000,
+    "simple_reference": 0.16500000655651093,
+    "train_min": 15.0,
+    "peak_vram_gb": 2.6,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.460281606380206,
+  "last10_loss": 0.05181645923465835,
+  "steps": 18177,
+  "gpu_h": 0.259,
+  "end": "2027-01-01 00:12:08"
+}
